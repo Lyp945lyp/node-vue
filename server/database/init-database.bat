@@ -2,7 +2,8 @@
 REM 用于在Windows命令提示符中初始化数据库的批处理脚本
 
 SET MYSQL_USER=root
-SET MYSQL_DB_SCRIPT=init.sql
+@REM 切换数据库脚本执行
+SET MYSQL_DB_SCRIPT=ecommerce_init.sql
 
 REM 检查MySQL命令是否可用
 mysql --version >nul 2>&1

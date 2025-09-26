@@ -1,3 +1,4 @@
+// 导入mysql2模块
 const mysql = require('mysql2/promise');
 
 // 数据库配置，从db.js中获取

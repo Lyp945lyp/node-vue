@@ -1,7 +1,7 @@
 # 用于在PowerShell中初始化数据库的脚本
 
 $mysqlUser = "root"
-$scriptPath = "init.sql"
+$scriptPath = "ecommerce_init.sql"
 
 # 检查MySQL命令是否可用
 try {
